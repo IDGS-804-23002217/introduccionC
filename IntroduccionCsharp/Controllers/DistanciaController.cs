@@ -11,7 +11,7 @@ namespace IntroduccionCsharp.Controllers
     {
         public ActionResult Index()
         {
-            return View();
+            return View(); 
         }
 
         public ActionResult Distancia()
