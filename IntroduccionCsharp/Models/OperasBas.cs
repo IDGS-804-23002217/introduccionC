@@ -13,7 +13,7 @@ namespace IntroduccionCsharp.Models
 
             public void Suma()
             {
-                this.Res = this.Num1 + this.Num2;
+            this.Res = this.Num1 + this.Num2;
             }
         }
     }

@@ -15,7 +15,7 @@ namespace IntroduccionCsharp.Controllers
 
         public ActionResult About()
         {
-            ViewBag.Message = "Paola Estefania Rocha Munoz";
+            ViewBag.Message = "Roberto Cardiel";
             ViewBag.grupo = "INDGS904";
 
             return View();

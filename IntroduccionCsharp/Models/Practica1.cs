@@ -18,8 +18,6 @@ namespace EjemploCsharp
 
             string dato2;
 
-            System.Diagnostics.Debug.WriteLine("Tadeo gei");
-
 
             Console.WriteLine("Ingresa cal 1: ");
 
